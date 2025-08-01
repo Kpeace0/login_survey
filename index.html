@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Language Selection -->
+  <div class="language-select">English (US)</div>
+
+  <!-- Login Box -->
+  <div class="login-box" id="loginPage">
+    <div class="logo">
+      <img src="https://i.postimg.cc/ZnJ0qKT4/unnamed-1.png" alt="Demo Logo">
+    </div>
+
+    <form onsubmit="goToThankYou(event)">
+      <input type="text" placeholder="Phone number, username, or email" required>
+      <input type="password" placeholder="Password" required>
+      <button type="submit">Log In</button>
+      <p style="text-align:center; color: gray; font-size: 12px; margin-top: 10px;">
+  ⚠️ This is a demo login page made for educational or charity awareness purposes.  
+  It is not affiliated with Instagram or collecting any personal data.
+</p>
+
+    </form>
+
+   <a href="https://www.instagram.com/accounts/password/reset/?hl=en" class="forgot-link">Forgotten password?</a>
+
+<a href="https://www.instagram.com/accounts/emailsignup/?hl=en" class="create-account-btn">
+  <strong>Create new account</strong>
+</a>    
+  </div>
+
+
+  <!-- Thank You Box -->
+  <div class="thank-you-box" id="thankYouPage" style="display: none;">
+    <h2>Thank You for Helping! ❤️</h2>
+    <p>Showing initiative toward a good cause.</p>
+    <p>Team Charity</p>
+  <a href="https://kpeace0.github.io/curly-octo-eureka/" class="create-account-btn">
+  <strong>Back to site</strong>
+  </div>
+
+
+  <script src="script.js"></script>
+</body>
+</html>
